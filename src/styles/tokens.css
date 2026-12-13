@@ -1,0 +1,51 @@
+/*
+ * FrameDock Design Tokens
+ * Dark-only charcoal, graphite, and warm neutral palette with muted olive accents.
+ * Typography variables mirror config/appConfig.js so licensed fonts can be swapped centrally.
+ */
+
+:root {
+  /* Fonts */
+  --font-ui: "Segoe UI Variable Text", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, "Courier New", monospace;
+
+  /* Surfaces (60% canvas / 30% structural) */
+  --bg-app: #121311;
+  --bg-sidebar: #161714;
+  --bg-titlebar: #151613;
+  --bg-surface: #1b1d19;
+  --bg-surface-subtle: #181a16;
+  --bg-surface-hover: #22251f;
+  --bg-input: #141512;
+
+  /* Borders */
+  --border-subtle: #272a23;
+  --border-strong: #353930;
+
+  /* Typography colors */
+  --text-primary: #e7e5df;
+  --text-secondary: #a6a49b;
+  --text-muted: #76756e;
+
+  /* Accent (10% budget: muted olive / moss green) */
+  --accent-primary: #6f8258;
+  --accent-primary-hover: #7c9063;
+  --accent-primary-active: #62744d;
+  --accent-primary-text: #f3f5ef;
+  --accent-subtle: rgba(111, 130, 88, 0.14);
+  --accent-border: rgba(111, 130, 88, 0.42);
+
+  /* Semantic / Window Chrome */
+  --window-close-hover: #8f3b33;
+  --window-close-text: #f5eceb;
+
+  /* Radii & Spacing */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --sidebar-width: 224px;
+  --titlebar-height: 44px;
+
+  /* Motion */
+  --transition-fast: 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}
